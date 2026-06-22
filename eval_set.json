@@ -1,0 +1,52 @@
+[
+  {
+    "question": "When was Python first released?",
+    "expected": "Python was first released in 1991.",
+    "in_document": true
+  },
+  {
+    "question": "Who created Python?",
+    "expected": "Python was created by Guido van Rossum.",
+    "in_document": true
+  },
+  {
+    "question": "What type of programming language is Python?",
+    "expected": "Python is a high-level, interpreted programming language.",
+    "in_document": true
+  },
+  {
+    "question": "Who created Python and when was it first released?",
+    "expected": "Python was created by Guido van Rossum and first released in 1991.",
+    "in_document": true
+  },
+  {
+    "question": "Why is Python considered easy to learn?",
+    "expected": "Python is considered easy to learn because of its simple syntax and readability.",
+    "in_document": true
+  },
+  {
+    "question": "What are two key features of Python?",
+    "expected": "Python is interpreted and has a simple, readable syntax.",
+    "in_document": true
+  },
+  {
+    "question": "Is Python compiled or interpreted, and what does that mean?",
+    "expected": "Python is interpreted, meaning code is executed line by line rather than compiled all at once.",
+    "in_document": true
+  },
+  {
+    "question": "Why is Python widely used in multiple domains?",
+    "expected": "Python is widely used because it is versatile, easy to learn, and has extensive libraries.",
+    "in_document": true
+  },
+  {
+    "question": "What is the latest version of Python?",
+    "expected": "I don't have that information.",
+    "in_document": false
+  },
+  {
+    "question": "Who maintains Python today?",
+    "expected": "I don't have that information.",
+    "in_document": false
+  }
+]
